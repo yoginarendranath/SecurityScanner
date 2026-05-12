@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SecurityScanner" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#238636</item>
+        <item name="colorPrimaryDark">#0D1117</item>
+        <item name="colorAccent">#58A6FF</item>
+    </style>
+</resources>
